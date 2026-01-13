@@ -1,0 +1,121 @@
+<!--
+  ============================================
+  FILE: brand-story.html
+  LOCATION: MyDukaan Dashboard → Design → Edit Homepage or About Page
+  PURPOSE: Brand story section with USPs
+  ============================================
+
+  INSTRUCTIONS:
+  1. Add to homepage or create a separate "About" page
+  2. Customize text and icons
+  3. This can also be used for "Why Choose Us" section
+-->
+
+<section class="brand-story">
+  <div class="container">
+    <div class="section-header">
+      <h2 data-animate="fade-up">The Duke's & Duchess Story</h2>
+      <p data-animate="fade-up">
+        Founded on the principles of excellence and sophistication, Duke's & Duchess brings you curated luxury that stands the test of time. Every piece in our collection is thoughtfully selected to embody elegance, quality, and timeless style.
+      </p>
+    </div>
+
+    <div class="usp-grid">
+      <!-- USP 1: Free Shipping -->
+      <div class="usp-item" data-animate="fade-up">
+        <div class="usp-icon">
+          🚚
+        </div>
+        <h3 class="usp-title">Free Worldwide Shipping</h3>
+        <p class="usp-description">
+          Enjoy complimentary shipping on all orders above $100, delivered to your doorstep with care.
+        </p>
+      </div>
+
+      <!-- USP 2: Quality Guarantee -->
+      <div class="usp-item" data-animate="fade-up">
+        <div class="usp-icon">
+          ✓
+        </div>
+        <h3 class="usp-title">Quality Guaranteed</h3>
+        <p class="usp-description">
+          Each product undergoes rigorous quality checks to ensure you receive only the finest craftsmanship.
+        </p>
+      </div>
+
+      <!-- USP 3: Secure Payment -->
+      <div class="usp-item" data-animate="fade-up">
+        <div class="usp-icon">
+          🔒
+        </div>
+        <h3 class="usp-title">Secure Payments</h3>
+        <p class="usp-description">
+          Shop with confidence using our encrypted payment gateway and secure checkout process.
+        </p>
+      </div>
+
+      <!-- USP 4: 24/7 Support -->
+      <div class="usp-item" data-animate="fade-up">
+        <div class="usp-icon">
+          💬
+        </div>
+        <h3 class="usp-title">24/7 Concierge Service</h3>
+        <p class="usp-description">
+          Our dedicated team is always here to assist you with personalized shopping recommendations.
+        </p>
+      </div>
+    </div>
+
+    <div class="text-center" style="margin-top: 48px;" data-animate="fade-up">
+      <a href="/about" class="btn btn-gold btn-lg">Learn More About Us</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Additional brand story styles if needed */
+  .brand-story {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+  }
+
+  .brand-story .section-header p {
+    color: #fafafa;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  @media (max-width: 767px) {
+    .usp-grid {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>
+
+<!--
+  ============================================
+  CUSTOMIZATION INSTRUCTIONS:
+  ============================================
+
+  1. EDIT TEXT CONTENT:
+     - Update the brand story text in the section-header
+     - Customize each USP title and description
+     - Change the "Learn More" button link
+
+  2. CUSTOMIZE ICONS:
+     Replace emoji icons with:
+     - Font Awesome icons: <i class="fas fa-shipping-fast"></i>
+     - SVG icons from your brand
+     - Or keep the emojis for simplicity
+
+  3. ADD/REMOVE USPs:
+     - Copy/paste usp-item divs to add more features
+     - Keep it to 4-6 items for best visual balance
+     - Grid auto-adjusts to fit items
+
+  4. COLOR SCHEME:
+     The section uses a dark gradient background (primary-color)
+     To change it, edit the .brand-story background in <style>
+
+  ============================================
+-->

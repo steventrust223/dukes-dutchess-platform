@@ -1,0 +1,178 @@
+<!--
+  ============================================
+  FILE: featured-products.html
+  LOCATION: MyDukaan Dashboard → Design → Edit Homepage → Add Custom HTML Block
+  PURPOSE: Featured products section with luxury styling
+  ============================================
+
+  INSTRUCTIONS:
+  1. Go to mydukaan Dashboard → Design → Homepage Editor
+  2. Add this HTML block after the hero section
+  3. Update product links, images, and details
+  4. Note: MyDukaan may have built-in product widgets - use those if available
+  5. This is for custom product showcases or if you need specific styling
+-->
+
+<section class="featured-products">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">Curated Selection</span>
+      <h2>Featured Collection</h2>
+      <p>Handpicked luxury items crafted for discerning tastes</p>
+    </div>
+
+    <div class="product-grid" data-stagger="100">
+      <!-- Product 1 -->
+      <div class="product-item" data-animate="fade-up">
+        <div class="product-image-wrapper">
+          <div class="product-badges">
+            <span class="badge badge-new">New</span>
+          </div>
+          <a href="/product/luxury-watch">
+            <img src="https://via.placeholder.com/400x400" alt="Luxury Watch" class="product-image">
+          </a>
+          <button class="quick-view-btn btn btn-primary btn-sm">Quick View</button>
+          <button class="wishlist-btn" data-product-id="1" aria-label="Add to wishlist">
+            ♡
+          </button>
+        </div>
+        <div class="product-info">
+          <span class="product-category">Timepieces</span>
+          <a href="/product/luxury-watch" class="product-title">Classic Luxury Watch</a>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(24)</span>
+          </div>
+          <div class="product-price">
+            <span class="price-current">$499</span>
+          </div>
+          <button class="product-add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-item" data-animate="fade-up">
+        <div class="product-image-wrapper">
+          <div class="product-badges">
+            <span class="badge badge-bestseller">Bestseller</span>
+          </div>
+          <a href="/product/leather-bag">
+            <img src="https://via.placeholder.com/400x400" alt="Leather Bag" class="product-image">
+          </a>
+          <button class="quick-view-btn btn btn-primary btn-sm">Quick View</button>
+          <button class="wishlist-btn" data-product-id="2" aria-label="Add to wishlist">
+            ♡
+          </button>
+        </div>
+        <div class="product-info">
+          <span class="product-category">Accessories</span>
+          <a href="/product/leather-bag" class="product-title">Premium Leather Bag</a>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(89)</span>
+          </div>
+          <div class="product-price">
+            <span class="price-current">$899</span>
+            <span class="price-original">$1,199</span>
+            <span class="price-discount">25% OFF</span>
+          </div>
+          <button class="product-add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-item" data-animate="fade-up">
+        <div class="product-image-wrapper">
+          <div class="product-badges">
+            <span class="badge badge-luxury">Exclusive</span>
+          </div>
+          <a href="/product/silk-scarf">
+            <img src="https://via.placeholder.com/400x400" alt="Silk Scarf" class="product-image">
+          </a>
+          <button class="quick-view-btn btn btn-primary btn-sm">Quick View</button>
+          <button class="wishlist-btn" data-product-id="3" aria-label="Add to wishlist">
+            ♡
+          </button>
+        </div>
+        <div class="product-info">
+          <span class="product-category">Fashion</span>
+          <a href="/product/silk-scarf" class="product-title">Designer Silk Scarf</a>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(42)</span>
+          </div>
+          <div class="product-price">
+            <span class="price-current">$249</span>
+          </div>
+          <button class="product-add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-item" data-animate="fade-up">
+        <div class="product-image-wrapper">
+          <a href="/product/sunglasses">
+            <img src="https://via.placeholder.com/400x400" alt="Sunglasses" class="product-image">
+          </a>
+          <button class="quick-view-btn btn btn-primary btn-sm">Quick View</button>
+          <button class="wishlist-btn" data-product-id="4" aria-label="Add to wishlist">
+            ♡
+          </button>
+        </div>
+        <div class="product-info">
+          <span class="product-category">Eyewear</span>
+          <a href="/product/sunglasses" class="product-title">Luxury Sunglasses</a>
+          <div class="product-rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-count">(18)</span>
+          </div>
+          <div class="product-price">
+            <span class="price-current">$349</span>
+          </div>
+          <button class="product-add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center" style="margin-top: 48px;">
+      <a href="/collections/all" class="btn btn-secondary btn-lg">View All Products</a>
+    </div>
+  </div>
+</section>
+
+<!--
+  ============================================
+  CUSTOMIZATION NOTES:
+  ============================================
+
+  1. REPLACE PLACEHOLDER IMAGES:
+     - Change all "https://via.placeholder.com/400x400" to your product image URLs
+     - Use square images (1:1 ratio) for best results
+     - Recommended size: 800x800px minimum
+
+  2. UPDATE PRODUCT INFORMATION:
+     - href: Product page URLs
+     - product-category: Category name
+     - product-title: Product name
+     - product-rating: Star count and review count
+     - price-current: Current price
+     - price-original: Original price (if on sale)
+     - data-product-id: Unique product ID for wishlist
+
+  3. BADGES:
+     - badge-new: For new products
+     - badge-sale: For sale items
+     - badge-bestseller: For bestsellers
+     - badge-luxury: For exclusive items
+
+  4. TO ADD MORE PRODUCTS:
+     - Copy one complete product-item div
+     - Update all product information
+     - Keep the grid responsive (4 columns on desktop, 2 on mobile)
+
+  5. NOTE FOR MYDUKAAN:
+     If mydukaan provides a built-in product widget, use that instead.
+     This HTML is for custom product showcases or landing pages.
+
+  ============================================
+-->

@@ -1,0 +1,249 @@
+/**
+ * ============================================
+ * FILE: 01-variables.css
+ * LOCATION: MyDukaan Dashboard → Settings → Custom CSS (ADD FIRST)
+ * PURPOSE: Brand colors, fonts, spacing variables
+ * ============================================
+ *
+ * INSTRUCTIONS:
+ * 1. This MUST be the first CSS file added to mydukaan
+ * 2. All other CSS files depend on these variables
+ * 3. Customize colors and fonts here to match your brand
+ */
+
+:root {
+  /* ========================================
+     BRAND COLORS - Duke's & Duchess
+     ======================================== */
+
+  /* Primary Colors */
+  --primary-color: #1a1a1a;           /* Luxury Black */
+  --primary-light: #2d2d2d;           /* Lighter Black */
+  --primary-dark: #000000;            /* Pure Black */
+
+  /* Secondary Colors */
+  --secondary-color: #c9a961;         /* Luxury Gold */
+  --secondary-light: #e4cd9e;         /* Light Gold */
+  --secondary-dark: #a88a4a;          /* Dark Gold */
+
+  /* Accent Colors */
+  --accent-color: #8b7355;            /* Warm Brown */
+  --accent-light: #b39a7d;            /* Light Brown */
+
+  /* Neutral Colors */
+  --white: #ffffff;
+  --off-white: #fafafa;
+  --light-gray: #f5f5f5;
+  --medium-gray: #e0e0e0;
+  --dark-gray: #4a4a4a;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-light: #999999;
+
+  /* Status Colors */
+  --success-color: #4caf50;
+  --error-color: #e74c3c;
+  --warning-color: #ff9800;
+  --info-color: #2196f3;
+
+  /* Background Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #fafafa;
+  --bg-dark: #1a1a1a;
+  --bg-gold: #f8f6f1;
+
+  /* Border Colors */
+  --border-light: #e0e0e0;
+  --border-medium: #cccccc;
+  --border-dark: #999999;
+  --border-gold: #c9a961;
+
+  /* ========================================
+     TYPOGRAPHY
+     ======================================== */
+
+  /* Font Families */
+  --font-primary: 'Playfair Display', 'Georgia', serif;     /* Luxury serif for headings */
+  --font-secondary: 'Montserrat', 'Helvetica', sans-serif;  /* Clean sans-serif for body */
+  --font-accent: 'Cormorant', 'Times New Roman', serif;     /* Elegant serif for special text */
+
+  /* Font Sizes */
+  --font-size-xs: 0.75rem;      /* 12px */
+  --font-size-sm: 0.875rem;     /* 14px */
+  --font-size-base: 1rem;       /* 16px */
+  --font-size-md: 1.125rem;     /* 18px */
+  --font-size-lg: 1.25rem;      /* 20px */
+  --font-size-xl: 1.5rem;       /* 24px */
+  --font-size-2xl: 2rem;        /* 32px */
+  --font-size-3xl: 2.5rem;      /* 40px */
+  --font-size-4xl: 3rem;        /* 48px */
+  --font-size-5xl: 3.75rem;     /* 60px */
+
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-black: 900;
+
+  /* Line Heights */
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  --line-height-loose: 2;
+
+  /* Letter Spacing */
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.05em;
+  --letter-spacing-wider: 0.1em;
+  --letter-spacing-widest: 0.15em;
+
+  /* ========================================
+     SPACING SYSTEM (8px base)
+     ======================================== */
+
+  --spacing-xs: 0.5rem;     /* 8px */
+  --spacing-sm: 1rem;       /* 16px */
+  --spacing-md: 1.5rem;     /* 24px */
+  --spacing-lg: 2rem;       /* 32px */
+  --spacing-xl: 3rem;       /* 48px */
+  --spacing-2xl: 4rem;      /* 64px */
+  --spacing-3xl: 6rem;      /* 96px */
+  --spacing-4xl: 8rem;      /* 128px */
+
+  /* Container Widths */
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1280px;
+  --container-2xl: 1536px;
+
+  /* ========================================
+     BORDERS & RADIUS
+     ======================================== */
+
+  --border-width-thin: 1px;
+  --border-width-medium: 2px;
+  --border-width-thick: 4px;
+
+  --border-radius-none: 0;
+  --border-radius-sm: 0.25rem;    /* 4px */
+  --border-radius-md: 0.5rem;     /* 8px */
+  --border-radius-lg: 0.75rem;    /* 12px */
+  --border-radius-xl: 1rem;       /* 16px */
+  --border-radius-full: 9999px;   /* Fully rounded */
+
+  /* ========================================
+     SHADOWS & ELEVATION
+     ======================================== */
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+  --shadow-2xl: 0 25px 50px rgba(0, 0, 0, 0.25);
+
+  /* Luxury Gold Shadows */
+  --shadow-gold-sm: 0 2px 4px rgba(201, 169, 97, 0.1);
+  --shadow-gold-md: 0 4px 8px rgba(201, 169, 97, 0.15);
+  --shadow-gold-lg: 0 8px 16px rgba(201, 169, 97, 0.2);
+
+  /* Inner Shadow */
+  --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+
+  /* ========================================
+     TRANSITIONS & ANIMATIONS
+     ======================================== */
+
+  --transition-fast: 150ms ease-in-out;
+  --transition-base: 250ms ease-in-out;
+  --transition-slow: 400ms ease-in-out;
+  --transition-slower: 600ms ease-in-out;
+
+  --easing-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --easing-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  --easing-luxury: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* ========================================
+     Z-INDEX LAYERS
+     ======================================== */
+
+  --z-index-dropdown: 1000;
+  --z-index-sticky: 1020;
+  --z-index-fixed: 1030;
+  --z-index-modal-backdrop: 1040;
+  --z-index-modal: 1050;
+  --z-index-popover: 1060;
+  --z-index-tooltip: 1070;
+
+  /* ========================================
+     BREAKPOINTS (for reference in media queries)
+     ======================================== */
+
+  --breakpoint-xs: 320px;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1400px;
+
+  /* ========================================
+     LUXURY SPECIFIC VARIABLES
+     ======================================== */
+
+  /* Premium Product Badge */
+  --badge-luxury-bg: linear-gradient(135deg, #c9a961 0%, #a88a4a 100%);
+  --badge-luxury-text: #ffffff;
+
+  /* Luxury Gradient Overlays */
+  --gradient-dark: linear-gradient(135deg, rgba(26, 26, 26, 0.95) 0%, rgba(26, 26, 26, 0.7) 100%);
+  --gradient-gold: linear-gradient(135deg, #c9a961 0%, #e4cd9e 100%);
+  --gradient-luxury: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+
+  /* Luxury Border Styles */
+  --border-luxury: 1px solid var(--border-gold);
+  --border-luxury-double: 3px double var(--border-gold);
+
+  /* Premium Button Gradient */
+  --button-gradient: linear-gradient(135deg, #c9a961 0%, #a88a4a 100%);
+  --button-gradient-hover: linear-gradient(135deg, #a88a4a 0%, #c9a961 100%);
+}
+
+/* ========================================
+   GOOGLE FONTS IMPORT
+   ======================================== */
+
+/* Import luxury fonts from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&family=Montserrat:wght@300;400;500;600;700&family=Cormorant:wght@300;400;500;600;700&display=swap');
+
+/* ========================================
+   DARK MODE VARIABLES (Optional)
+   ======================================== */
+
+/* If mydukaan supports dark mode, uncomment this section */
+/*
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-primary: #1a1a1a;
+    --bg-secondary: #2d2d2d;
+    --text-primary: #ffffff;
+    --text-secondary: #cccccc;
+    --border-light: #4a4a4a;
+  }
+}
+*/
+
+/* ========================================
+   USAGE EXAMPLES IN OTHER CSS FILES:
+   ========================================
+
+   color: var(--primary-color);
+   font-family: var(--font-primary);
+   padding: var(--spacing-md);
+   border-radius: var(--border-radius-md);
+   box-shadow: var(--shadow-lg);
+   transition: all var(--transition-base);
+
+   ======================================== */

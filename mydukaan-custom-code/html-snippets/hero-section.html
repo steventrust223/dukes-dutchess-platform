@@ -1,0 +1,102 @@
+<!--
+  ============================================
+  FILE: hero-section.html
+  LOCATION: MyDukaan Dashboard → Design → Edit Homepage → Add Custom HTML Block (TOP)
+  PURPOSE: Luxury hero section with CTA buttons
+  ============================================
+
+  INSTRUCTIONS:
+  1. Go to mydukaan Dashboard → Design → Edit Pages → Homepage
+  2. Add a "Custom HTML" block at the top
+  3. Paste this entire code
+  4. Replace the background image URL and text with your content
+  5. Save and publish
+-->
+
+<section class="hero" style="background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8'); background-size: cover; background-position: center;">
+  <div class="hero-content">
+    <span class="hero-subtitle">Luxury Lifestyle Collection</span>
+    <h1 class="hero-title">Duke's & Duchess</h1>
+    <p class="hero-description">
+      Discover timeless elegance and sophistication. Experience luxury crafted for those who appreciate the finer things in life.
+    </p>
+    <div class="hero-buttons">
+      <a href="/collections" class="btn btn-primary btn-lg">Shop Collection</a>
+      <a href="/about" class="btn btn-secondary btn-lg">Our Story</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Additional hero styles (if not in main CSS) */
+  .hero {
+    position: relative;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(26, 26, 26, 0.8) 0%, rgba(26, 26, 26, 0.4) 100%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 48px 24px;
+  }
+
+  @media (max-width: 767px) {
+    .hero {
+      min-height: 400px;
+    }
+
+    .hero-title {
+      font-size: 2.5rem !important;
+    }
+
+    .hero-buttons {
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn {
+      width: 100%;
+    }
+  }
+</style>
+
+<!--
+  ============================================
+  CUSTOMIZATION INSTRUCTIONS:
+  ============================================
+
+  1. BACKGROUND IMAGE:
+     Replace the URL in style="background-image: url('...')"
+     Use high-resolution images (min 1920x1080px)
+
+  2. TEXT CONTENT:
+     - hero-subtitle: Small text above title
+     - hero-title: Main heading
+     - hero-description: Description text
+
+  3. BUTTONS:
+     - Update href attributes to your collection/about page URLs
+     - Change button text as needed
+     - Add more buttons by copying the <a> tag
+
+  4. COLORS:
+     All colors are controlled by the CSS variables in 01-variables.css
+     If you want custom colors for this section only, add them in the <style> section above
+
+  ============================================
+-->

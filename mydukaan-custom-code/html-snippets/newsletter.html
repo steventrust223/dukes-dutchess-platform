@@ -1,0 +1,174 @@
+<!--
+  ============================================
+  FILE: newsletter.html
+  LOCATION: MyDukaan Dashboard → Design → Edit Homepage or Footer
+  PURPOSE: Newsletter signup section
+  ============================================
+
+  INSTRUCTIONS:
+  1. Add to homepage (above footer) or integrate into footer
+  2. Connect form to mydukaan's email marketing or your email service
+  3. This form uses the custom-interactions.js for validation
+-->
+
+<section class="newsletter">
+  <div class="container">
+    <div data-animate="fade-up">
+      <h2>Join Our Exclusive Circle</h2>
+      <p>
+        Subscribe to receive early access to new collections, exclusive offers, and style inspiration curated just for you.
+      </p>
+
+      <form class="newsletter-form" action="/newsletter/subscribe" method="POST">
+        <input
+          type="email"
+          name="email"
+          class="newsletter-input"
+          placeholder="Enter your email address"
+          required
+          aria-label="Email address"
+        >
+        <button type="submit" class="newsletter-button">
+          Subscribe
+        </button>
+      </form>
+
+      <p style="font-size: 12px; color: rgba(255,255,255,0.7); margin-top: 16px;">
+        By subscribing, you agree to our <a href="/privacy-policy" style="color: #c9a961; text-decoration: underline;">Privacy Policy</a>.
+        Unsubscribe anytime.
+      </p>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Additional newsletter styles */
+  .newsletter {
+    text-align: center;
+  }
+
+  .newsletter h2 {
+    margin-bottom: 16px;
+  }
+
+  .newsletter p {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 32px;
+  }
+
+  @media (max-width: 767px) {
+    .newsletter-form {
+      flex-direction: column;
+    }
+
+    .newsletter-input,
+    .newsletter-button {
+      width: 100%;
+    }
+  }
+</style>
+
+<!--
+  ============================================
+  ALTERNATIVE: FOOTER NEWSLETTER VERSION
+  ============================================
+  Use this version if you want newsletter in footer:
+-->
+
+<!--
+<div class="footer-newsletter">
+  <div class="footer-newsletter-content">
+    <h3 class="footer-newsletter-title">Stay Connected</h3>
+    <p class="footer-newsletter-description">
+      Get exclusive updates, offers, and style tips delivered to your inbox.
+    </p>
+
+    <form class="footer-newsletter-form" action="/newsletter/subscribe" method="POST">
+      <input
+        type="email"
+        name="email"
+        class="footer-newsletter-input"
+        placeholder="Your email address"
+        required
+      >
+      <button type="submit" class="footer-newsletter-button">
+        Subscribe
+      </button>
+    </form>
+
+    <p style="font-size: 12px; color: rgba(255,255,255,0.6); margin-top: 12px;">
+      We respect your privacy. Unsubscribe at any time.
+    </p>
+  </div>
+</div>
+-->
+
+<!--
+  ============================================
+  INTEGRATION WITH EMAIL SERVICES:
+  ============================================
+
+  FOR MYDUKAAN:
+  - Check if mydukaan has a built-in newsletter integration
+  - Go to Settings → Marketing → Email Marketing
+  - Connect your email service provider (Mailchimp, SendGrid, etc.)
+  - Update the form action attribute to mydukaan's endpoint
+
+  FOR MAILCHIMP:
+  1. Log into Mailchimp
+  2. Go to Audience → Signup forms → Embedded forms
+  3. Copy the form action URL
+  4. Replace "/newsletter/subscribe" with your Mailchimp action URL
+  5. Keep the input name as "EMAIL" for Mailchimp
+
+  Example:
+  <form action="https://yourdomain.us1.list-manage.com/subscribe/post?u=xxx&id=xxx" method="POST">
+    <input type="email" name="EMAIL" ... >
+    <button type="submit">Subscribe</button>
+  </form>
+
+  FOR OTHER EMAIL SERVICES:
+  - ConvertKit: Use their form embed code
+  - SendGrid: Use Marketing Campaigns signup forms
+  - Custom API: Integrate via JavaScript (see custom-interactions.js)
+
+  ============================================
+  CUSTOMIZATION INSTRUCTIONS:
+  ============================================
+
+  1. UPDATE TEXT:
+     - Headline: "Join Our Exclusive Circle"
+     - Description: Benefits of subscribing
+     - Privacy note at bottom
+
+  2. FORM ACTION:
+     - Change action="/newsletter/subscribe" to your email service endpoint
+     - Or use mydukaan's built-in newsletter feature
+
+  3. STYLING:
+     - Colors are controlled by CSS variables
+     - Background gradient is in 01-variables.css
+     - Adjust button text and size as needed
+
+  4. PRIVACY COMPLIANCE:
+     - Include link to privacy policy
+     - Add consent checkbox if required by law (GDPR)
+     - Provide clear unsubscribe information
+
+  5. SUCCESS MESSAGE:
+     The form validation and success messages are handled by
+     custom-interactions.js. You can customize the messages there.
+
+  6. ADD CONSENT CHECKBOX (if needed for GDPR):
+
+  <label style="display: flex; align-items: center; gap: 8px; margin-top: 16px;">
+    <input type="checkbox" name="consent" required>
+    <span style="font-size: 12px;">
+      I agree to receive marketing emails from Duke's & Duchess
+    </span>
+  </label>
+
+  ============================================
+-->
